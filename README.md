@@ -1,8 +1,11 @@
 # Indra
 
-Coffee, learning, moon-bound //
+Web3 creator exploring AI agents, creator tools, and useful open-source skills.
 
-Exploring AI, Web3, and useful tools for creators.
+- Building practical skills for video and creator workflows
+- Interested in Web3 safety, early warnings, and clear documentation
+- Learning in public through small, useful contributions
 
-- X: [@0xndra](https://x.com/0xndra)
-- LinkedIn: [Indra](https://www.linkedin.com/in/0xndra/)
+X: [@0xndra](https://x.com/0xndra)  
+Website: [0xndra.xyz](https://0xndra.xyz)  
+LinkedIn: [Indra](https://www.linkedin.com/in/0xndra/)
